@@ -276,5 +276,385 @@ Salary Month: December 2026
           SALARY SLIP
 ========================================
 '''
+--------------------------------------------------------_-------_-------
+program 1.  ====>
+
+
+print("===== ENGLISH QUIZ =====")
+
+score = 0
+
+print("\nQ1. What is the opposite of Hot?")
+print("1. Cold")
+print("2. Warm")
+print("3. Heat")
+print("4. Fire")
+
+q1 = int(input("Enter Option: "))
+
+if q1 == 1:
+    print("Correct!")
+    score = score + 1
+else:
+    print("Wrong!")
+
+print("\nQ2. What is the plural of Child?")
+print("1. Childs")
+print("2. Children")
+print("3. Childes")
+print("4. Childrens")
+
+q2 = int(input("Enter Option: "))
+
+if q2 == 2:
+    print("Correct!")
+    score = score + 1
+else:
+    print("Wrong!")
+
+print("\nQ3. Choose the correct spelling.")
+print("1. Beautifull")
+print("2. Beutiful")
+print("3. Beautiful")
+print("4. Beautifool")
+
+q3 = int(input("Enter Option: "))
+
+if q3 == 3:
+    print("Correct!")
+    score = score + 1
+else:
+    print("Wrong!")
+
+print("\nQ4. What is the past tense of Go?")
+print("1. Goed")
+print("2. Gone")
+print("3. Going")
+print("4. Went")
+
+q4 = int(input("Enter Option: "))
+
+if q4 == 4:
+    print("Correct!")
+    score = score + 1
+else:
+    print("Wrong!")
+
+print("\nQ5. Choose the correct article: ___ Apple")
+print("1. A")
+print("2. An")
+print("3. The")
+print("4. No Article")
+
+q5 = int(input("Enter Option: "))
+
+if q5 == 2:
+    print("Correct!")
+    score = score + 1
+else:
+    print("Wrong!")
+
+print("\n===== QUIZ RESULT =====")
+print("Your Score:", score, "/ 5")
+
+if score == 5:
+    print("Excellent Performance!")
+elif score >= 3:
+    print("Good Performance!")
+else:
+    print("Need More Practice!")
+
+ 
+program 2 ========>
+
+
+print("===== MAIN MENU =====")
+print("1. Simple Calculator")
+print("2. English Quiz Application")
+
+choice = int(input("Enter Your Choice: "))
+
+if choice == 1:
+
+    print("\n===== SIMPLE CALCULATOR =====")
+
+    a = int(input("Enter First Number: "))
+    b = int(input("Enter Second Number: "))
+
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+
+    op = int(input("Enter Operator Choice: "))
+
+    if op == 1:
+        print("Addition =", a + b)
+
+    elif op == 2:
+        print("Subtraction =", a - b)
+
+    elif op == 3:
+        print("Multiplication =", a * b)
+
+    elif op == 4:
+        if b != 0:
+            print("Division =", a / b)
+        else:
+            print("Cannot Divide by Zero")
+
+    else:
+        print("Invalid Operator Choice")
+
+
+elif choice == 2:
+
+    print("\n===== ENGLISH QUIZ =====")
+
+    score = 0
+
+    print("\nQ1. Opposite of Hot?")
+    print("1. Cold")
+    print("2. Warm")
+    print("3. Heat")
+    print("4. Fire")
+
+    q1 = int(input("Enter Option: "))
+
+    if q1 == 1:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ2. Plural of Child?")
+    print("1. Childs")
+    print("2. Children")
+    print("3. Childes")
+    print("4. Childrens")
+
+    q2 = int(input("Enter Option: "))
+
+    if q2 == 2:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ3. Correct Spelling?")
+    print("1. Beautifull")
+    print("2. Beutiful")
+    print("3. Beautiful")
+    print("4. Beautifool")
+
+    q3 = int(input("Enter Option: "))
+
+    if q3 == 3:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ4. Past Tense of Go?")
+    print("1. Goed")
+    print("2. Gone")
+    print("3. Going")
+    print("4. Went")
+
+    q4 = int(input("Enter Option: "))
+
+    if q4 == 4:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ5. Choose Correct Article: ___ Apple")
+    print("1. A")
+    print("2. An")
+    print("3. The")
+    print("4. No Article")
+
+    q5 = int(input("Enter Option: "))
+
+    if q5 == 2:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\n===== QUIZ RESULT =====")
+    print("Your Score:", score, "/ 5")
+
+    if score == 5:
+        print("Excellent Performance!")
+    elif score >= 3:
+        print("Good Performance!")
+    else:
+        print("Need More Practice!")
+
+else:
+    print("Invalid Menu Choice!")
+
+program 3 ========>**********
+
+print("===== MAIN MENU =====")
+print("1. Simple Calculator")
+print("2. English Quiz Application")
+print("3. Restaurant Billing System")
+
+choice = int(input("Enter Your Choice: "))
+
+if choice == 1:
+
+    print("\n===== SIMPLE CALCULATOR =====")
+
+    a = int(input("Enter First Number: "))
+    b = int(input("Enter Second Number: "))
+
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+
+    op = int(input("Enter Operator Choice: "))
+
+    if op == 1:
+        print("Addition =", a + b)
+    elif op == 2:
+        print("Subtraction =", a - b)
+    elif op == 3:
+        print("Multiplication =", a * b)
+    elif op == 4:
+        if b != 0:
+            print("Division =", a / b)
+        else:
+            print("Cannot Divide by Zero")
+    else:
+        print("Invalid Choice")
+
+
+elif choice == 2:
+
+    print("\n===== ENGLISH QUIZ =====")
+
+    score = 0
+
+    print("\nQ1. Opposite of Hot?")
+    print("1. Cold")
+    print("2. Warm")
+    print("3. Heat")
+    print("4. Fire")
+
+    q1 = int(input("Enter Option: "))
+
+    if q1 == 1:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ2. Plural of Child?")
+    print("1. Childs")
+    print("2. Children")
+    print("3. Childes")
+    print("4. Childrens")
+
+    q2 = int(input("Enter Option: "))
+
+    if q2 == 2:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ3. Correct Spelling?")
+    print("1. Beautifull")
+    print("2. Beutiful")
+    print("3. Beautiful")
+    print("4. Beautifool")
+
+    q3 = int(input("Enter Option: "))
+
+    if q3 == 3:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ4. Past Tense of Go?")
+    print("1. Goed")
+    print("2. Gone")
+    print("3. Going")
+    print("4. Went")
+
+    q4 = int(input("Enter Option: "))
+
+    if q4 == 4:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nQ5. Choose Correct Article: ___ Apple")
+    print("1. A")
+    print("2. An")
+    print("3. The")
+    print("4. No Article")
+
+    q5 = int(input("Enter Option: "))
+
+    if q5 == 2:
+        print("Correct!")
+        score = score + 1
+    else:
+        print("Wrong!")
+
+    print("\nYour Score:", score, "/ 5")
+
+
+elif choice == 3:
+
+    print("\n===== RESTAURANT BILLING SYSTEM =====")
+
+    print("1. Pizza - Rs. 150")
+    print("2. Burger - Rs. 80")
+    print("3. Sandwich - Rs. 60")
+
+    item = int(input("Select Your Item: "))
+    qty = int(input("Enter Quantity: "))
+
+    if item == 1:
+        price = 150
+        name = "Pizza"
+    elif item == 2:
+        price = 80
+        name = "Burger"
+    elif item == 3:
+        price = 60
+        name = "Sandwich"
+    else:
+        price = 0
+        name = "Invalid Item"
+
+    if price > 0 and qty > 0:
+
+        total = price * qty
+
+        print("\n===== CUSTOMER BILL =====")
+        print("Item Name:", name)
+        print("Price:", price)
+        print("Quantity:", qty)
+        print("Total Amount: Rs.", total)
+
+    else:
+        print("Invalid Item or Quantity!")
+
+else:
+    print("Invalid Menu Choice!")
+
+
+
+
 
 
